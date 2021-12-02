@@ -8,3 +8,4 @@
 2. `Request` needs `Answer` or not.   
     *  `Retransmittion`(optional), `Answer Time-out`(optional), `response check`(nessary)
 
+![image](https://user-images.githubusercontent.com/18367863/144337164-7095947b-6efc-4dc0-8c7c-c5ae0252aa1b.png)
